@@ -13,6 +13,17 @@ What I do have, however, are USGS quads from [TopoView](https://ngmdb.usgs.gov/t
 
 <figure>
   <img src="/images/puerto-rico-railway-traces.jpg" alt="Map of Puerto Rico showing the traced railway lines in colour, running along the north, west and south coasts and around the east end of the island." width="1346" height="542" />
+  <ul class="legend">
+    <li><span style="background:#8c75d8"></span>American Railroad Co. of Porto Rico</li>
+    <li><span style="background:#0dce3d"></span>Asociacion Azucarera Cooperativa Lafayette</li>
+    <li><span style="background:#7de335"></span>Eastern Sugar Associates</li>
+    <li><span style="background:#e44414"></span>Fajardo Development Co</li>
+    <li><span style="background:#bf35ce"></span>Ferrocarril de Pasto Viejo</li>
+    <li><span style="background:#d86d9c"></span>Ferrocarriles del Este</li>
+    <li><span style="background:#31d9c8"></span>Guanica Central</li>
+    <li><span style="background:#eedc11"></span>Ponce and Guayama Railroad</li>
+    <li><span style="background:#6f97cb"></span>Operator not identified (military and industrial spurs)</li>
+  </ul>
   <figcaption>Basemap &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</figcaption>
 </figure>
 
