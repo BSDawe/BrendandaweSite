@@ -2,7 +2,7 @@
 title: "Puerto Rico Historic Railway GIS"
 description: "Downloadable geometry for historic Puerto Rico passenger carriers"
 date: 2026-12-25
-draft: true
+draft: false
 ---
 
 In putting together the Digital Model Railway I've generally been able to rely on various resources (public railway shapefiles, OpenStreetMap and hobbyist websites) to assemble railway geometry. I have had to do blessedly little hand-tracing of lost railways.
